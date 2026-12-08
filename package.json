@@ -1,3 +1,4 @@
+
 {
   "name": "fruitwaste",
   "version": "1.0.0",
@@ -38,6 +39,7 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
+    "build": "expo export --platform web",
     "lint": "expo lint"
   },
   "private": true
