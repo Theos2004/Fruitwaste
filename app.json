@@ -8,7 +8,11 @@
     "scheme": "fruitwaste",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.novielheheh.fruitwaste",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -17,11 +21,13 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.novielheheh.fruitwaste"
     },
     "web": {
       "output": "server",
       "favicon": "./assets/images/favicon.png"
+      
     },
     "plugins": [
       "expo-router",
@@ -37,6 +43,16 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "39b1b4b0-74b2-41a1-8751-45fa874b2ec2"
+      }
     }
   }
 }
